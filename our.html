@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AyraSoft - Digital Craftsmanship</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #111111;
+            color: #e0e0e0;
+            font-family: 'Inter', sans-serif;
+        }
+        .line-parent {
+            overflow: hidden;
+            padding: 2px 0;
+        }
+        .line-child {
+            transform: translateY(100%);
+        }
+        .project-image {
+            overflow: hidden;
+            border-radius: 0.5rem;
+        }
+        .project-image img {
+            transform: scale(1.1);
+            transition: transform 1s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        .project-image:hover img {
+            transform: scale(1);
+        }
+        .text-accent {
+            color: #4F46E5;
+        }
+        .bg-accent {
+             background-color: #4F46E5;
+        }
+        .hover\:bg-accent-dark:hover {
+            background-color: #4338CA;
+        }
+        .video-section {
+            height: 70vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .video-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+        .video-background video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            z-index: 2;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full z-50 p-6 md:p-8">
+        <nav class="flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-accent">AyraSoft</a>
+            <div class="flex items-center space-x-8 text-md font-medium">
+                <a href="#work" class="hover:text-white transition-colors">Work</a>
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#contact" class="bg-white text-black px-5 py-2 rounded-full hover:bg-gray-200 transition-colors">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="h-screen flex items-center justify-center text-center relative overflow-hidden">
+            <div class="video-background">
+                <video autoplay loop muted playsinline poster="https://placehold.co/1920x1080/111/fff?text=Loading...">
+                     <source src="mainvid.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay"></div>
+            </div>
+            <div class="max-w-4xl relative z-10">
+                <h1 class="text-5xl md:text-8xl font-extrabold tracking-tighter">
+                    <span class="line-parent"><span class="line-child">We Build</span></span>
+                    <span class="line-parent"><span class="line-child text-accent">Digital</span></span>
+                    <span class="line-parent"><span class="line-child">Experiences</span></span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-400 mt-8 max-w-2xl mx-auto">
+                     <span class="line-parent"><span class="line-child">AyraSoft is a digital design agency based in Mumbai, creating</span></span>
+                     <span class="line-parent"><span class="line-child">unforgettable websites and brands for clients worldwide.</span></span>
+                </p>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="container mx-auto px-6 md:px-8 py-20">
+             <h2 class="text-4xl font-bold mb-12">
+                <span class="line-parent"><span class="line-child">Our Services</span></span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="service-item">
+                    <h3 class="text-2xl font-bold text-accent">Web Design</h3>
+                    <p class="text-gray-400 mt-2">Creating stunning, user-centric websites that are built for performance and conversion.</p>
+                </div>
+                <div class="service-item">
+                    <h3 class="text-2xl font-bold text-accent">Branding</h3>
+                    <p class="text-gray-400 mt-2">Developing memorable brand identities that tell your story and connect with your audience.</p>
+                </div>
+                <div class="service-item">
+                    <h3 class="text-2xl font-bold text-accent">Development</h3>
+                    <p class="text-gray-400 mt-2">Building robust and scalable web applications with the latest technologies.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section id="work" class="container mx-auto px-6 md:px-8 py-20">
+            <h2 class="text-4xl font-bold mb-12">
+                <span class="line-parent"><span class="line-child">Featured Work</span></span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Project 1 -->
+                <div class="project">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Project 1">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-2xl font-bold">Momentum Sports</h3>
+                        <p class="text-gray-400">Branding & E-commerce</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project md:mt-32">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/1779487/pexels-photo-1779487.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Project 2">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-2xl font-bold">Artisan Restaurant</h3>
+                        <p class="text-gray-400">Website & Digital Presence</p>
+                    </div>
+                </div>
+                 <!-- Project 3 -->
+                <div class="project">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/5926382/pexels-photo-5926382.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Project 3">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-2xl font-bold">Kinetic Tech</h3>
+                        <p class="text-gray-400">Web Application Design</p>
+                    </div>
+                </div>
+                 <!-- Project 4 -->
+                <div class="project md:mt-32">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/4164418/pexels-photo-4164418.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Project 4">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-2xl font-bold">Éclat Fine Dining</h3>
+                        <p class="text-gray-400">Brand Identity & Website</p>
+                    </div>
+                </div>
+                 <!-- Project 5 -->
+                <div class="project">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/38544/imac-apple-mockup-app-38544.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Project 5">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-2xl font-bold">Quantum SaaS</h3>
+                        <p class="text-gray-400">UI/UX & Platform Design</p>
+                    </div>
+                </div>
+                 <!-- Project 6 -->
+                <div class="project md:mt-32">
+                    <div class="project-image">
+                        <img src="https://images.pexels.com/photos/6476587/pexels-photo-6476587.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Project 6">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-2xl font-bold">Nova Creative</h3>
+                        <p class="text-gray-400">Portfolio Website</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="video-section my-20">
+            <div class="video-background">
+                <video autoplay loop muted playsinline poster="https://placehold.co/1920x1080/111/fff?text=Loading...">
+                     <source src="mainvid.mp4" type="video/mp4">
+                </video>
+                <div class="video-overlay"></div>
+            </div>
+            <div class="relative z-10 text-center">
+                 <h2 class="text-4xl md:text-6xl font-bold">
+                    <span class="line-parent"><span class="line-child">We bring ideas to life.</span></span>
+                </h2>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="container mx-auto px-6 md:px-8 py-32 text-center">
+            <h2 class="text-4xl md:text-6xl font-bold max-w-4xl mx-auto">
+                <span class="line-parent"><span class="line-child">We are a team of designers,</span></span>
+                <span class="line-parent"><span class="line-child">developers, and strategists who</span></span>
+                <span class="line-parent"><span class="line-child">are passionate about creating</span></span>
+                <span class="line-parent"><span class="line-child">beautiful, functional, and</span></span>
+                <span class="line-parent"><span class="line-child">user-centered digital products.</span></span>
+            </h2>
+        </section>
+
+        <!-- Footer -->
+        <footer id="contact" class="bg-accent text-white py-24 px-6 md:px-8">
+            <div class="container mx-auto text-center">
+                <h2 class="text-5xl md:text-8xl font-extrabold tracking-tighter">
+                    <span class="line-parent"><span class="line-child">Let's Talk</span></span>
+                </h2>
+                <a href="mailto:ayrasoftglobal@gmail.com" class="text-2xl md:text-4xl mt-8 inline-block hover:underline">
+                     <span class="line-parent"><span class="line-child">ayrasoftglobal@gmail.com</span></span>
+                </a>
+                <p class="mt-24 text-indigo-200">&copy; 2025 AyraSoft</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // --- TEXT REVEAL ANIMATION ---
+        const lines = gsap.utils.toArray('.line-child');
+        lines.forEach((line, i) => {
+            gsap.from(line, {
+                y: '100%',
+                duration: 1.2,
+                ease: 'power4.out',
+                delay: i < 5 ? i * 0.1 + 0.5 : 0, // Delay only for hero text
+                scrollTrigger: {
+                    trigger: line.closest('.line-parent'),
+                    start: 'top 90%',
+                    toggleActions: 'play none none none'
+                }
+            });
+        });
+
+        // --- IMAGE & ELEMENT REVEAL ---
+        const projects = gsap.utils.toArray('.project');
+        projects.forEach(project => {
+            const imageContainer = project.querySelector('.project-image');
+            const image = project.querySelector('img');
+
+            gsap.from(imageContainer, {
+                clipPath: 'inset(100% 0% 0% 0%)',
+                duration: 1.5,
+                ease: 'power4.out',
+                scrollTrigger: {
+                    trigger: project,
+                    start: 'top 85%',
+                    toggleActions: 'play none none none'
+                }
+            });
+
+            gsap.fromTo(image, 
+                { y: '-10%' },
+                {
+                    y: '10%',
+                    ease: 'none',
+                    scrollTrigger: {
+                        trigger: project,
+                        scrub: true,
+                    }
+                }
+            );
+        });
+        
+        const serviceItems = gsap.utils.toArray('.service-item');
+        serviceItems.forEach((item, i) => {
+             gsap.from(item, {
+                opacity: 0,
+                y: 50,
+                duration: 1,
+                ease: 'power4.out',
+                delay: i * 0.1,
+                scrollTrigger: {
+                    trigger: '#services',
+                    start: 'top 80%',
+                    toggleActions: 'play none none none'
+                }
+            });
+        });
+
+    </script>
+</body>
+</html>
